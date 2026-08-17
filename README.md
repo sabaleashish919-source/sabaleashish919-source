@@ -12,7 +12,7 @@ Computer Engineering Student | Python & Flask Developer | AI/ML Enthusiast | Bui
 ![](https://streak-stats.demolab.com/?user=sabaleashish919-source&theme=dark&hide_border=false)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=sabaleashish919-source&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
-### ✍️ Random Dev Quote
+### ✍️ Random Devloper Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
 ### 🔝 Top Contributed Repo
